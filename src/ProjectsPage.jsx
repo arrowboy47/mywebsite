@@ -17,20 +17,6 @@ export default function ProjectsPage({ theme, setTheme }) {
   const current = useCurrentRepo();
   const projects = [
     {
-      title: "DIY Smart Telescope (Planned)",
-      description:
-        "A 3D-printed GoTo telescope mount with a Raspberry Pi Zero as its brain. The first goal is simple: pick an object, point at it, and track it. After that comes the part I'm most excited about, logging every pointing event and fitting a model that corrects the mount's own errors.",
-      tech: ["Raspberry Pi Zero W", "3D Printing", "INDI", "Stellarium", "Python"],
-      post: "smart-telescope",
-    },
-    {
-      title: "Local AI Server",
-      description:
-        "Two used AMD Radeon Pro V620s (64 GB of VRAM combined) in a secondhand HP workstation, running my models at home. The main model is split across both cards and served with vLLM, with smaller models alongside it for quick tasks. I wrote the tooling around it: health checks, memory guards, and a one-command rollback when an experiment goes wrong.",
-      tech: ["ROCm", "vLLM", "llama.cpp", "Linux", "Python"],
-      post: "two-gpus-one-model",
-    },
-    {
       title: "Model Router",
       description:
         "A small, fast classifier that reads each message to my AI agent and decides which local model should answer it, so a quick thank-you doesn't wait behind a big model. It runs on the CPU, falls back to the main model when unsure, and can be retrained on real traffic.",
@@ -45,20 +31,12 @@ export default function ProjectsPage({ theme, setTheme }) {
       post: "readsync",
     },
     {
-      title: "This Website",
-      repo: "mywebsite",
-      description:
-        "The portfolio you're reading: a React and Vite site themed with Catppuccin, with a markdown blog and a live view of what I pushed to GitHub most recently.",
-      tech: ["React", "Vite", "Tailwind CSS", "Vercel"],
-      github: "https://github.com/arrowboy47/mywebsite",
-      post: "sitecreation",
-    },
-    {
       title: "Homelab — thebigbox",
       description:
-        "My self-hosted everything-server: a Lenovo IdeaCentre running Ubuntu 24.04 with ~30 Docker containers, reachable from anywhere over a self-hosted WireGuard VPN. Media: Jellyfin for movies/TV, Kima for streaming my music library to my phone through a reverse proxy, Audiobookshelf for audiobooks, Kavita for ebooks and manga, Bookshelf for reading tracking, and qBittorrent for downloads. Photos and files: Immich as my Google Photos replacement (with ML search and face recognition) and Nextcloud for file sync. Infrastructure: Pi-hole handling DNS ad-blocking for the whole network, Nginx Proxy Manager for routing and TLS, CouchDB powering live sync of my Obsidian vault across devices, and Homarr + Dashdot as dashboards. It also hosts the data layer for my AI projects — a Postgres personal data warehouse with a Dash dashboard, and Honcho, the memory backend for my personal AI agent. The whole box is watched by a monitoring daemon I built that auto-restarts failed services.",
+        "My self-hosted everything-server: a Lenovo IdeaCentre running Ubuntu 24.04 with ~30 Docker containers, reachable from anywhere over a self-hosted WireGuard VPN. Media: Jellyfin for movies/TV, Kima for streaming my music library to my phone through a reverse proxy, Audiobookshelf for audiobooks, Kavita for ebooks and manga, Bookshelf for reading tracking, and qBittorrent for downloads. Photos and files: Immich as my Google Photos replacement (with ML search and face recognition) and Nextcloud for file sync. Infrastructure: Pi-hole handling DNS ad-blocking for the whole network, Nginx Proxy Manager for routing and TLS, CouchDB powering live sync of my Obsidian vault across devices, and Homarr + Dashdot as dashboards. It also hosts the data layer for my AI projects — a Postgres personal data warehouse with a Dash dashboard, and Honcho, the memory backend for my personal AI agent. The whole box is watched by a monitoring daemon I built that auto-restarts failed services. The AI side of the lab lives on a second machine, a secondhand HP workstation with two AMD Radeon Pro V620s (64 GB of VRAM combined). My main model is split across both cards and served with vLLM, with smaller models alongside it for quick tasks, plus tooling I wrote for health checks, memory guards, and one-command rollback.",
       image: ServerPic,
-      tech: ["Ubuntu 24.04", "Docker", "WireGuard", "Jellyfin", "Immich", "Nextcloud", "Pi-hole", "Postgres"],
+      tech: ["Ubuntu 24.04", "Docker", "WireGuard", "Jellyfin", "Immich", "Nextcloud", "Pi-hole", "Postgres", "ROCm", "vLLM"],
+      post: "two-gpus-one-model",
       github: null,
       demo: "#",
     },

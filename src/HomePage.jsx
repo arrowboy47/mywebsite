@@ -110,14 +110,21 @@ export default function HomePage({ theme, setTheme }) {
               <div className="flex justify-between gap-6 h-[15rem]">
                 {/* === Photo carousel === */}
                 <div className="w-1/2 relative border border-latte-surface2 dark:border-mocha-surface2 rounded-xl bg-latte-surface0 dark:bg-mocha-surface0 shadow-md overflow-hidden flex flex-col">
-                  <div className="absolute top-0 left-0 w-full bg-latte-surface1/80 dark:bg-mocha-surface1/40 backdrop-blur-sm text-center text-xs text-latte-text dark:text-mocha-text py-1">
+                  <div className="absolute top-0 left-0 z-[1] w-full bg-latte-surface1/80 dark:bg-mocha-surface1/40 backdrop-blur-sm text-center text-xs text-latte-text dark:text-mocha-text py-1">
                     {photoReel[currentIndex].alt}
                   </div>
-                  <img
-                    src={photoReel[currentIndex].src}
-                    alt={photoReel[currentIndex].alt}
-                    className="w-full h-full object-cover"
-                  />
+                  {/* All slides stay mounted and cross-fade, so switching never waits on a download */}
+                  {photoReel.map((photo, i) => (
+                    <img
+                      key={photo.src}
+                      src={photo.src}
+                      alt={photo.alt}
+                      aria-hidden={i !== currentIndex}
+                      className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-300 ${
+                        i === currentIndex ? "opacity-100" : "opacity-0"
+                      }`}
+                    />
+                  ))}
                   {/* Arrows */}
                   <button
                     onClick={() =>
