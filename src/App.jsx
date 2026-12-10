@@ -35,7 +35,7 @@ export default function App() {
       <Route path="/about" element={<AboutPage theme={theme} setTheme={setTheme} />} />
       <Route path="/blog" element={<BlogPage theme={theme} setTheme={setTheme} />} />
       <Route path="/blog/:slug" element={<PostPage theme={theme} />} />
-      <Route path="/projects" element={<ProjectsPage theme={theme} setTheme={setTheme} />} />
+      <Route path="/projects/:slug?" element={<ProjectsPage theme={theme} setTheme={setTheme} />} />
     </Routes>
   );
 }
