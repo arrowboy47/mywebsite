@@ -7,7 +7,9 @@ import profilePic from "./assets/Aiden.png";
 
 // for carousel
 import photo3 from "./assets/photos/3.jpg";
-import photo4 from "./assets/photos/4.jpg";
+import jiji from "./assets/photos/jiji.jpg";
+import blinkenlights from "./assets/photos/blinkenlights.jpg";
+import grub from "./assets/photos/grub.jpg";
 import photo5 from "./assets/photos/5.jpg";
 import photo6 from "./assets/photos/6.jpg";
 import photo7 from "./assets/photos/7.jpg";
@@ -30,8 +32,10 @@ export default function HomePage({ theme, setTheme }) {
 
   const photoReel = [
     { src: photo3, alt: "Modded Ipod" },
-    { src: photo4, alt: "Mega Garlic" },
+    { src: jiji, alt: "3D Printed Jiji" },
+    { src: blinkenlights, alt: "Server Night Lights" },
     { src: photo5, alt: "My Cat" },
+    { src: grub, alt: "GRUB Loading" },
     { src: photo6, alt: "Moma flic" },
     { src: photo7, alt: "CustomTeapot" },
     { src: photo9, alt: "Modded Switch" },

@@ -21,3 +21,8 @@ Before switching, I built a one-command profile switcher that snapshots the curr
 The two GPUs couldn't transfer data directly to each other. The cause turned out to be a virtualization setting (VT-d) that was off in the BIOS. Turning it on, plus one kernel flag, enabled peer-to-peer and gave a small but real speedup of a few percent.
 
 Not dramatic, but I like knowing why.
+
+<figure>
+  <img src="/posts/nvtop.jpg" alt="Checking on the cards from my phone with nvtop (one working hard, one napping)" />
+  <figcaption>Checking on the cards from my phone with nvtop (one working hard, one napping)</figcaption>
+</figure>

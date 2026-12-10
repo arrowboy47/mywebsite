@@ -58,3 +58,32 @@ A few things that bit me and are worth knowing:
 - **Gluetun VPN container** is the cleanest way to route your torrent client through a VPN. The download container joins Gluetun's network — if the VPN drops, downloads stop, not continue unprotected.
 
 It's become one of my favorite ongoing projects. Planning to add more over time — if you have questions or suggestions, email me or open a discussion.
+
+## Update: December 2026
+
+A lot has changed since I wrote this. thebigbox moved into a new body, and I built my own router out of an old Dell OptiPlex running OPNsense. Here is the current state of things, cables and all.
+
+<figure>
+  <img src="/posts/rack-table.jpg" alt="The current setup. The side table is doing its best." />
+  <figcaption>The current setup. The side table is doing its best.</figcaption>
+</figure>
+
+<figure>
+  <img src="/posts/router-surgery.jpg" alt="Router surgery on my desk" />
+  <figcaption>Router surgery on my desk</figcaption>
+</figure>
+
+<figure>
+  <img src="/posts/router-nic.jpg" alt="Adding the 10 gig network card. It later died after a breaker flip, so now there is a different one in there." />
+  <figcaption>Adding the 10 gig network card. It later died after a breaker flip, so now there is a different one in there.</figcaption>
+</figure>
+
+<figure>
+  <img src="/posts/router-ports.jpg" alt="Label your ports. Future you will be grateful." />
+  <figcaption>Label your ports. Future you will be grateful.</figcaption>
+</figure>
+
+<figure>
+  <img src="/posts/switches.jpg" alt="Two switches and an access point, stacked" />
+  <figcaption>Two switches and an access point, stacked</figcaption>
+</figure>

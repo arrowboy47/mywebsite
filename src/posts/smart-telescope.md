@@ -16,6 +16,12 @@ It's also a data science project hiding inside a telescope. Every time the mount
 
 ## The Plan
 
+<figure>
+  <img src="/posts/jiji-print.jpg" alt="Proof the 3D printer works. This is Jiji, not a telescope part." />
+  <figcaption>Proof the 3D printer works. This is Jiji, not a telescope part.</figcaption>
+</figure>
+
+
 The telescope breaks down into six pieces: optics, mount, motors and drivers, control software, focuser, and camera. The mount is the hard part, and it's also where my 3D printer earns its keep. The frame, axis housings, and motor brackets will be printed in carbon fiber nylon. The optics I'm buying (a used small refractor or reflector), not building.
 
 The Pi rides on the mount and handles pointing, tracking, and logging, so it works out in the field without a laptop. My home server does the heavier work afterwards: storing photos, plate solving (matching a photo's stars to a star map to learn exactly where the scope was looking), and retraining the model.

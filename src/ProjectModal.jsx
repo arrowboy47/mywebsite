@@ -90,6 +90,16 @@ export default function ProjectModal({ project, origin, onClose }) {
           <h3 className={heading}>Where it's at</h3>
           <p className="mt-1 leading-relaxed">{project.next}</p>
         </section>
+        {project.gallery && (
+          <div className="grid gap-3 sm:grid-cols-2">
+            {project.gallery.map((g) => (
+              <figure key={g.src} className={`${g.wide ? "sm:col-span-2" : ""} overflow-hidden rounded-2xl bg-latte-surface0 dark:bg-mocha-surface0`}>
+                <img src={g.src} alt={g.caption} loading="lazy" className={g.wide ? "w-full h-auto bg-white" : "h-52 w-full object-cover"} />
+                <figcaption className="px-3 py-2 text-sm">{g.caption}</figcaption>
+              </figure>
+            ))}
+          </div>
+        )}
         <ProjectLinks project={project} details={false} />
       </div>
     </dialog>

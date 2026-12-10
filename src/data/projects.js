@@ -1,6 +1,6 @@
 import CSpic from "../assets/photos/project/campsearch-home.png";
 import RecipePic from "../assets/photos/project/recipe-swipe.png";
-import ServerPic from "../assets/photos/project/homelab.jpg";
+import ServerPic from "../assets/photos/project/homelab-rack.jpg";
 import JaduPic from "../assets/photos/project/jadu-agent.jpg";
 import CoffeePic from "../assets/photos/project/coffee-site.png";
 import LocalAiPic from "../assets/photos/project/local-ai.jpg";
@@ -97,10 +97,18 @@ export const projects = [
         "Media is Jellyfin for movies and TV, Kima to stream my music to my phone, Audiobookshelf for audiobooks, Kavita for ebooks and manga, Bookshelf for tracking reading, and qBittorrent for downloads. Immich replaced Google Photos and Nextcloud handles file sync.",
         "Behind the scenes, Pi-hole blocks ads for the whole network, Nginx Proxy Manager handles routing and TLS, CouchDB keeps my Obsidian vault synced, and Homarr and Dashdot are the dashboards. It also holds the Postgres data warehouse (with a Dash dashboard) and Honcho, the memory for my agent.",
         "A monitoring daemon I built watches the whole thing and restarts services when they fall over, which they love to do when I'm not home.",
+        "The router is homemade too. It's an old Dell OptiPlex running OPNsense, with the network split up so the printer and guest devices can't poke around the servers.",
       ],
       next: "There is always one more container.",
       image: ServerPic,
       tech: ["Ubuntu 24.04", "Docker", "WireGuard", "Jellyfin", "Immich", "Nextcloud", "Pi-hole", "Postgres"],
+      gallery: [
+        { src: "/posts/rack-table.jpg", caption: "The whole setup, tucked under a very old side table" },
+        { src: "/posts/rack-night.jpg", caption: "Free mood lighting" },
+        { src: "/posts/switches.jpg", caption: "Yes, I label my ports" },
+        { src: "/posts/router-nic.jpg", caption: "The router getting its 10 gig card (rest in peace)" },
+        { src: "/posts/selfhost-ecosystem.jpg", caption: "The self-hosting rabbit hole, mapped by Dan Nanni (study-notes.org)", wide: true },
+      ],
     },
     {
       title: "readsync",
