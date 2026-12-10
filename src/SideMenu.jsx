@@ -33,13 +33,13 @@ export default function SideMenu({ setTheme }) {
 
       {/* === Sidebar Drawer === */}
       <aside
-        className={`fixed top-0 right-0 h-full w-64 overflow-y-auto 
+        className={`fixed top-0 left-0 h-full w-64 overflow-y-auto 
   bg-latte-surface0 dark:bg-mocha-surface0 
-  border-l border-latte-surface2 dark:border-mocha-surface2 
+  border-r border-latte-surface2 dark:border-mocha-surface2 
   shadow-lg transform transition-transform duration-300 z-40
-  ${menuOpen ? "translate-x-0" : "translate-x-full"}`}
+  ${menuOpen ? "translate-x-0" : "-translate-x-full"}`}
       >
-        <div className="flex flex-col gap-6 p-4">
+        <div className="flex flex-col gap-6 p-4 pt-20">
           {/* === Navigation box === */}
           <div className="border border-latte-surface2 dark:border-mocha-surface2 rounded-xl bg-latte-surface0 dark:bg-mocha-surface0 shadow-md p-4">
             <nav className="flex flex-col gap-2 w-full">

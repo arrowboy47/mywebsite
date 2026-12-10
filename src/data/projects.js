@@ -176,6 +176,7 @@ export const projects = [
       ],
       next: "It's basically a ranking problem, which is a fun one for a stats person.",
       tech: ["Python", "SQLite", "Local LLMs", "Hermes Agent", "Telegram"],
+      cardImage: "/posts/job-dashboard.png",
       gallery: [{ src: "/posts/job-dashboard.png", caption: "The dashboard, best matches on top", wide: true }],
     },
     {
