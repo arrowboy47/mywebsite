@@ -13,7 +13,6 @@ import photo6 from "./assets/photos/6.jpg";
 import photo7 from "./assets/photos/7.jpg";
 import photo9 from "./assets/photos/9.jpg";
 import photo10 from "./assets/photos/10.jpg";
-import photo11 from "./assets/photos/11.jpg";
 import MusicPlayer from "./MusicPlayer.jsx";
 
 // for theme switch
@@ -37,7 +36,6 @@ export default function HomePage({ theme, setTheme }) {
     { src: photo7, alt: "CustomTeapot" },
     { src: photo9, alt: "Modded Switch" },
     { src: photo10, alt: "3Mil y/o Stalactite" },
-    { src: photo11, alt: "Camp Trip" },
   ];
 
   // prevent body scrolling when sidebar is open on mobile

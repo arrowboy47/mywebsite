@@ -1,66 +1,32 @@
 import { useState, useEffect } from "react";
 import { Github, Star, GitFork } from "lucide-react";
+import { OWNER, useCurrentRepo } from "./utils/currentProject.js";
 
 export default function ProjectTracker() {
-  const [repoData, setRepoData] = useState(null);
+  const repoData = useCurrentRepo();
+  const repoName = repoData?.name;
   const [commitData, setCommitData] = useState({
     lastPushDate: null,
     commitsToday: 0,
     daysSincePush: null,
   });
 
-  const repoOwner = "arrowboy47";
-  const repoName = "campSearch";
-
-  const githubRepoUrl = `https://api.github.com/repos/${repoOwner}/${repoName}`;
-  const githubCommitsUrl = `https://api.github.com/repos/${repoOwner}/${repoName}/commits`;
-
   useEffect(() => {
-    async function fetchRepoInfo() {
-      try {
-        const [repoRes, commitsRes] = await Promise.all([
-          fetch(githubRepoUrl),
-          fetch(githubCommitsUrl),
-        ]);
-
-        // Handle potential API errors gracefully
-        if (!repoRes.ok || !commitsRes.ok) {
-          console.error("GitHub API request failed");
-          return;
-        }
-
-        const repo = await repoRes.json();
-        const commits = await commitsRes.json();
-
-        // Make sure the commits result is an array
-        if (!Array.isArray(commits) || commits.length === 0) {
-          console.warn("No commits returned or API rate limit hit.");
-          return;
-        }
-
-        const lastCommit = commits[0];
-        const lastPush = new Date(lastCommit.commit.author.date);
-        const today = new Date();
-        const diffDays = Math.floor((today - lastPush) / (1000 * 60 * 60 * 24));
-
-        const todayString = lastPush.toISOString().split("T")[0];
-        const commitsToday = commits.filter((c) =>
-          c.commit.author.date.startsWith(todayString)
-        ).length;
-
-        setRepoData(repo);
+    if (!repoName) return;
+    fetch(`https://api.github.com/repos/${OWNER}/${repoName}/commits`)
+      .then((res) => (res.ok ? res.json() : []))
+      .then((commits) => {
+        if (!Array.isArray(commits) || commits.length === 0) return;
+        const lastPush = new Date(commits[0].commit.author.date);
+        const day = lastPush.toISOString().split("T")[0];
         setCommitData({
           lastPushDate: lastPush.toDateString(),
-          commitsToday,
-          daysSincePush: diffDays,
+          commitsToday: commits.filter((c) => c.commit.author.date.startsWith(day)).length,
+          daysSincePush: Math.floor((Date.now() - lastPush) / (1000 * 60 * 60 * 24)),
         });
-      } catch (err) {
-        console.error("GitHub fetch error:", err);
-      }
-    }
-
-    fetchRepoInfo();
-  }, []);
+      })
+      .catch((err) => console.error("GitHub fetch error:", err));
+  }, [repoName]);
 
   // Determine color based on days since last push
   const getStatusColor = () => {
@@ -85,12 +51,12 @@ export default function ProjectTracker() {
 
       {/* Repo link */}
       <a
-        href={`https://github.com/${repoOwner}/${repoName}`}
+        href={`https://github.com/${OWNER}/${repoName ?? ""}`}
         target="_blank"
         rel="noopener noreferrer"
         className="text-lg font-semibold text-latte-mauve dark:text-mocha-mauve hover:underline break-all"
       >
-        {repoName}
+        {repoName ?? (repoData === null ? "See my GitHub" : "Loading...")}
       </a>
 
       {/* Activity info */}

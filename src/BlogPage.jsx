@@ -7,9 +7,12 @@ import { Linkedin, Github, Mail } from "lucide-react";
 import { Link } from "react-router-dom";
 import { getAllPosts } from "./utils/loadPosts.js";
 import { marked } from "marked";
+import CurrentBanner from "./CurrentBanner.jsx";
+import { useCurrentRepo } from "./utils/currentProject.js";
 
 export default function BlogPage({ theme, setTheme }) {
   const posts = getAllPosts();
+  const current = useCurrentRepo();
   return (
     <PageBackground theme={theme} lightImage={blogLight} darkImage={blogDark}>
       <div className="min-h-screen flex flex-col text-latte-text dark:text-mocha-text">
@@ -22,6 +25,12 @@ export default function BlogPage({ theme, setTheme }) {
             Blog
           </h1>
         </header>
+
+        {current && (
+          <div className="w-full max-w-3xl mx-auto px-4 mb-8">
+            <CurrentBanner repo={current} />
+          </div>
+        )}
 
         {/* Main Content */}
         <main

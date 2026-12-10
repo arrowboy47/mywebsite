@@ -9,8 +9,8 @@ I got the idea to create this site to showcase projects that I am working on and
 ### What I used
 - React for the frontend
 - TailwindCSS for styling
-- GitHub Pages for hosting
+- Vercel for hosting
 
 I also used **Vite** for dev builds.
 
-Repo: [GitHub](https://github.com/arrowboy47/).
+Repo: [GitHub](https://github.com/arrowboy47/mywebsite).

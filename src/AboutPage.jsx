@@ -2,6 +2,7 @@ import SideMenu from "./SideMenu.jsx";
 import campingPic from "./assets/photos/camping.png";
 import musicPic from "./assets/photos/music.png";
 import linuxPic from "./assets/photos/linux.png";
+import { BsBarChartFill } from "react-icons/bs";
 
 import {
   SiPython,
@@ -15,6 +16,13 @@ import {
   SiReact,
   SiGit,
   SiTailwindcss,
+  SiCplusplus,
+  SiGnubash,
+  SiScikitlearn,
+  SiPytorch,
+  SiSnowflake,
+  SiDatabricks,
+  SiFastapi,
 } from "react-icons/si";
 import { Link } from "react-router-dom";
 import { ArrowLeft, Linkedin, Github, Mail } from "lucide-react";
@@ -112,6 +120,54 @@ export default function AboutPage({ theme, setTheme }) {
               <div className="flex flex-col items-center hover:scale-110 transition-transform duration-200">
                 <SiDocker className="w-10 h-10 text-[#2496ED]" />
                 <span className="text-sm mt-2">Docker</span>
+              </div>
+
+              {/* C++ */}
+              <div className="flex flex-col items-center hover:scale-110 transition-transform duration-200">
+                <SiCplusplus className="w-10 h-10 text-[#659AD2]" />
+                <span className="text-sm mt-2">C++</span>
+              </div>
+
+              {/* Bash */}
+              <div className="flex flex-col items-center hover:scale-110 transition-transform duration-200">
+                <SiGnubash className="w-10 h-10 text-[#4EAA25]" />
+                <span className="text-sm mt-2">Bash</span>
+              </div>
+
+              {/* scikit-learn */}
+              <div className="flex flex-col items-center hover:scale-110 transition-transform duration-200">
+                <SiScikitlearn className="w-10 h-10 text-[#F7931E]" />
+                <span className="text-sm mt-2">scikit-learn</span>
+              </div>
+
+              {/* PyTorch */}
+              <div className="flex flex-col items-center hover:scale-110 transition-transform duration-200">
+                <SiPytorch className="w-10 h-10 text-[#EE4C2C]" />
+                <span className="text-sm mt-2">PyTorch</span>
+              </div>
+
+              {/* Snowflake */}
+              <div className="flex flex-col items-center hover:scale-110 transition-transform duration-200">
+                <SiSnowflake className="w-10 h-10 text-[#29B5E8]" />
+                <span className="text-sm mt-2">Snowflake</span>
+              </div>
+
+              {/* Databricks */}
+              <div className="flex flex-col items-center hover:scale-110 transition-transform duration-200">
+                <SiDatabricks className="w-10 h-10 text-[#FF3621]" />
+                <span className="text-sm mt-2">Databricks</span>
+              </div>
+
+              {/* FastAPI */}
+              <div className="flex flex-col items-center hover:scale-110 transition-transform duration-200">
+                <SiFastapi className="w-10 h-10 text-[#009688]" />
+                <span className="text-sm mt-2">FastAPI</span>
+              </div>
+
+              {/* Power BI */}
+              <div className="flex flex-col items-center hover:scale-110 transition-transform duration-200">
+                <BsBarChartFill className="w-10 h-10 text-[#F2C811]" />
+                <span className="text-sm mt-2">Power BI</span>
               </div>
 
               {/* Linux */}
