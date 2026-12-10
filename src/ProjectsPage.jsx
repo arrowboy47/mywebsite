@@ -5,11 +5,9 @@ import projectsDark from "./assets/backgrounds/blog-dark.png";
 import { Github, ExternalLink } from "lucide-react";
 import CSpic from "./assets/photos/project/campsearch-home.png";
 import RecipePic from "./assets/photos/project/recipe-swipe.png";
-import KoboPic from "./assets/photos/project/kobodashboard.png";
 import ServerPic from "./assets/photos/project/homelab.jpg";
 import HomarrPic from "./assets/photos/project/HomarrDB.png";
 import JaduPic from "./assets/photos/project/jadu-agent.jpg";
-import JobAgentPic from "./assets/photos/project/job-agent.jpeg";
 import CoffeePic from "./assets/photos/project/coffee-site.png";
 
 export default function ProjectsPage({ theme, setTheme }) {
@@ -33,11 +31,11 @@ export default function ProjectsPage({ theme, setTheme }) {
       demo: "#",
     },
     {
-      title: "Job Applying Agent",
+      title: "Job Matching Agent",
       description:
-        "An AI agent that deletes the boring 80% of job hunting. I send a search from Telegram ('senior data roles, remote US'), and it scans postings across 20+ applicant tracking systems (Greenhouse, Lever, Ashby, Workday and more), scores each posting against my resume using a structured evaluation framework, and keeps the best matches. For each one it generates a tailored resume and cover letter as Google Docs and logs everything — scores, links, status — to a Google Sheet tracker. I review the drafts, edit what I want, and apply manually through the logged URLs; the agent never submits anything on my behalf. The interesting part is the feedback loop: on each new run it diffs my hand-edits against its original drafts and distills the patterns into guidance for the next generation round, so the drafts keep getting closer to my voice.",
-      image: JobAgentPic,
-      tech: ["Claude Code", "Node.js", "Google Docs/Sheets API", "Telegram"],
+        "A tool that answers one question: which of these jobs are actually worth my time? Hundreds of postings can use nearly the same wording while asking for very different things. This agent scans postings across 20+ applicant tracking systems (Greenhouse, Lever, Ashby, Workday and more), evaluates each one with a structured framework against my skills, experience, and interests, and ranks the results so the best fits rise to the top. Scores, links, and status land in a Google Sheet, so I can skip the digging and spend my time on the most relevant opportunities.",
+      image: null,
+      tech: ["Claude Code", "Node.js", "Google Sheets API", "Telegram"],
       github: "https://github.com/arrowboy47/career-ops",
       demo: "#",
     },
@@ -67,15 +65,6 @@ export default function ProjectsPage({ theme, setTheme }) {
       tech: ["HTML/CSS/JS", "EmailJS", "Docker"],
       github: "https://github.com/arrowboy47/coffee_orders",
       demo: "#",
-    },
-    {
-      title: "Kobo Dashboard",
-      description:
-        "A customized E-ink dashboard running on a Kobo Sage e-reader. Displays Google Calendar events, sunrise/sunset times, moon phase, 2026 goals, and rotating images — all served from a self-hosted Docker container.",
-      image: KoboPic,
-      tech: ["Docker", "HTML/CSS", "Google Calendar API", "RackNerd VPS"],
-      github: "https://github.com/arrowboy47/kobo-dashboard",
-      demo: "http://104.168.7.21:3333/today.png",
     },
   ];
 

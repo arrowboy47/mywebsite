@@ -24,7 +24,7 @@ The soul file is version-controlled. Jadu can *suggest* amendments when it notic
 
 Here's the current roster:
 
-- **Website Maintainer** — keeps personal self-hosted sites updated (this site, coffee log, Kobo dashboard, browser homepage)
+- **Website Maintainer** — keeps personal self-hosted sites updated (this site, coffee log, browser homepage)
 - **Communications Agent** — monitors Gmail, iMessage (via BlueBubbles), Telegram; drafts replies, parses conversations for calendar events
 - **Home Assistant Maintainer** — controls smart home (blinds, sunlamp) via self-hosted Home Assistant
 - **Media Manager** — cleans up broken or unused media files on request

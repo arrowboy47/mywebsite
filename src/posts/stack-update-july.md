@@ -1,7 +1,7 @@
 ---
 title: "Stack Update: OpenClaw Became Real"
 date: "2026-07-15"
-description: "Three months later — the personal AI system I designed in April is actually running. Here's what changed, what shipped, and what got deleted."
+description: "Three months later — the personal AI system I designed in April is actually running. Here's what I've updated, shipped, and decided to remove."
 ---
 
 Back in April I wrote up a design for OpenClaw — a personal AI system with a primary agent named Jadu orchestrating a bunch of subagents. That post was all sketches and ambition. This one is the update: most of it is real now, though it looks pretty different from the original design.
@@ -14,7 +14,7 @@ The skill library is the part I underestimated. Jadu currently has 111 skills in
 
 For memory, Jadu uses [Honcho](https://github.com/plastic-labs/honcho) running in Docker on thebigbox — it models the user (me) across conversations in the background, so the agent gets better at knowing what I mean over time.
 
-These are the models under the hood: a gemma4:31B cloud model through Ollama on the Mac Mini's Neural Engine, with a smaller local Qwen fallback served by llama.cpp on the same box. No API bills for the day-to-day stuff.
+The models under the hood are a gemma4:31B cloud model through Ollama on the Mac Mini's Neural Engine, with a smaller local Qwen fallback served by llama.cpp on the same box. No API bills for the day-to-day stuff.
 
 ## The personal database actually shipped
 
@@ -24,7 +24,7 @@ The nice part: I built almost none of it by hand. It came out of a workflow wher
 
 ## Current project: the job applying agent
 
-The project tracker on my homepage points at it now — an agent that searches job postings across the big ATS providers, scores them against my resume, and generates tailored resume + cover letter drafts as Google Docs with everything logged to a tracking sheet. I review and apply manually; the agent just deletes the boring 80%.
+The project tracker on my homepage points at it now — an agent that searches job postings across the big ATS providers, scores them against my skills, experience, and interests, and ranks them in a tracking sheet. Lots of postings sound alike but ask for very different things, so this surfaces the ones that are actually a good fit.
 
 ## Docs, cleanup, and lessons
 

@@ -46,8 +46,10 @@ export default function AboutPage({ theme, setTheme }) {
               Hey, I’m Aiden Kelly 👋
             </h2>
             <p className=" text-latte-subtext1 dark:text-mocha-subtext1 leading-relaxed">
-              I am a data scientist who, as I mentioned before, a recent statistics graduate from Cal Poly SLO with a passion for stats, cool tech projects, and nature. I am really looking forward to starting my career in the analytics world.
-              I think that stats are so important for great decision making. Numbers keep people accountable and can ground decisions in reality rather than feelings, which can lead to poor or even harmful choices. That’s why I make it a point to stay informed and use data thoughtfully in my everyday life. In order to generate good incites for a specific problem, you need to have a good understanding of the topic. That’s one of the reasons I love statistics, it allows me to explore so many different disciplines, giving me the chance to dive into new fields and continuously expand my knowledge.
+              I'm a data scientist with a statistics degree from Cal Poly SLO, and I like working where technology, statistics, and real problems meet. Lately that means AI models (including running them on my own hardware), building technical projects, and using data to figure out what's actually going on.
+              <br />
+              <br />
+              Good data keeps decisions grounded in reality instead of gut feelings. Getting real insight also means understanding the problem itself, which is one of my favorite things about statistics: it gives me a reason to dive into all kinds of new fields.
             </p>
           </section>
 
@@ -131,32 +133,35 @@ export default function AboutPage({ theme, setTheme }) {
             <h2 className="text-2xl font-semibold text-latte-mauve dark:text-mocha-mauve mb-3">
               Interests
             </h2>
-            <p className="text-latte-subtext1 dark:text-mocha-subtext1 leading-relaxed">
-              <img
-                src={campingPic}
-                alt="Camping trip"
-                className="float-right ml-4 mb-2 w-48 h-auto rounded-xl shadow-md border border-latte-surface2 dark:border-mocha-surface2"
-              />
-              One way I love to explore new fields is through my hobbies. I love being out in nature and going camping, it's such a great way to reset. 
-              <br />
-              Along a similar line of resetting, I am always listening to music.
-              <img
-                src={musicPic}
-                alt="Music setup"
-                className="float-left mr-4 mb-2 w-48 h-auto rounded-xl shadow-md border border-latte-surface2 dark:border-mocha-surface2"
-              />
-              I got into music kinda late in life, but I cannot live without it
-              now. I love listening to jazz, electronic, rap, alt rock, prog
-              rock, and pop (check my Last.fm).
-              <br />
-              I also have really been obsessed with opensource software. I have been using linux for my operating system for over 5 years now, it has been such a great experience. 
+            <div className="text-latte-subtext1 dark:text-mocha-subtext1 leading-relaxed space-y-4 flow-root">
+              <p>
               <img
                 src={linuxPic}
                 alt="Linux desktop"
                 className="float-right ml-4 mb-2 w-48 h-auto rounded-xl shadow-md border border-latte-surface2 dark:border-mocha-surface2"
               />
-              I have learned so much about computers and had the chance showoff my creativity through customizations. My love for it has led me down the road of self hosting! I recently set up a homeserver with all my media on it and looking to expand what I can do with it.
-            </p>
+              I've used Linux as my operating system for over 5 years, and it has taught me a ton about computers while letting me get creative with customization. It also got me hooked on open-source software and writing my own.
+              </p>
+              <p>
+              That led me to self-hosting. My home server runs my media and a growing list of services, and it's where I try out new projects and local AI models.
+              </p>
+              <p>
+              <img
+                src={musicPic}
+                alt="Music setup"
+                className="float-left mr-4 mb-2 w-48 h-auto rounded-xl shadow-md border border-latte-surface2 dark:border-mocha-surface2"
+              />
+              Away from the terminal, I'm always listening to music. I got into it kind of late in life, but now I can't live without it: jazz, electronic, rap, alt rock, prog rock, and pop (check my Last.fm).
+              </p>
+              <p>
+              <img
+                src={campingPic}
+                alt="Camping trip"
+                className="float-right ml-4 mb-2 w-48 h-auto rounded-xl shadow-md border border-latte-surface2 dark:border-mocha-surface2"
+              />
+              I also love being out in nature and going camping. It's the best way I know to reset.
+              </p>
+            </div>
           </section>
 
           {/* === Contact Me === */}
@@ -165,8 +170,8 @@ export default function AboutPage({ theme, setTheme }) {
               Contact Me
             </h2>
             <p className="text-latte-subtext1 dark:text-mocha-subtext1 mb-4">
-              I’d love to connect! Whether it’s about stats, work, or you just
-              find something interesting and wanna chat about it, feel free to
+              I’d love to connect! Whether it’s about stats, projects, or something
+              you found interesting and wanna chat about, feel free to
               reach out.
             </p>
             <div className="flex justify-center gap-6 text-latte-mauve dark:text-mocha-mauve">

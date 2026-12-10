@@ -20,11 +20,11 @@ The scope I care about:
 
 ## The Architecture I'd Use
 
-Lightweight. Sadly I dont have $2k-$3k to spare on building a fully spec'd out AI server (though you have no idea how badly I want one). This means no massive LLM running locally for everything. I was using my claude code subscription within openclaw, but now Anthropic has pulled support :(, so now I'm high and dry. I hope to maybe get a mac mini. My plan:
+Lightweight. Sadly I don't have $2k-$3k to spare on building a fully spec'd out AI server (though you have no idea how badly I want one). This means no massive LLM running locally for everything. I was using my claude code subscription within openclaw, but now Anthropic has pulled support :(, so now I'm high and dry. I hope to maybe get a mac mini. My plan:
 
 1. **Monitoring layer** — a small script (or Uptime Kuma) checks each service on a cron schedule, writes a status file
 2. **Alert layer** — if a check fails, send a Telegram message. Simple, no AI needed yet.
-3. **Query layer** — *this* is where LLM comes in. When I ask "what's the status of the server?" or "why is Sonarr not finding anything?", the agent reads the recent logs and status file and gives me an actual answer, not raw JSON
+3. **Query layer** — *this* is where the LLM comes in. When I ask "what's the status of the server?" or "why is Sonarr not finding anything?", the agent reads the recent logs and status file and gives me an actual answer, not raw JSON
 
 The LLM doesn't need to run constantly. It only gets invoked when I ask it something or when an alert triggers a "explain this error" call.
 

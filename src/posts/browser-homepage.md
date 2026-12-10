@@ -4,20 +4,20 @@ date: "2026-03-01"
 description: "Why I replaced the default new tab page with a custom homepage, and what I put on it."
 ---
 
-The default new tab page on most browsers is either a search box surrounded by ads or a minimalist void. I've mostly used the blank screen, but I thought be cool if there could be someting actually useful there for me. 
+The default new tab page on most browsers is either a search box surrounded by ads or a minimalist void. I've mostly used the blank screen, but I thought it'd be cool to have something actually useful there. 
 
 ## What I Wanted
 
 My goals were:
 
 - Quick links to the tools I actually use (not bookmarks I never clean up)
-- Something that looks good (can follow my desktop theme and uses Catppuccin theme (i use it EVERYWHERE))
+- Something that looks good (can follow my desktop theme and uses Catppuccin theme (I use it EVERYWHERE))
 
 <!-- SCREENSHOT: full browser homepage -->
 
 ## What's On It
 
-The homepage I built (a.k.a forked from some rand person and added tweaks to) is basically just all links to frequently used sites and self-hosted services (Reading Log, Server Dashboard, Coffee site, etc.)
+The homepage I built (a.k.a forked from some random person and tweaked) is basically just all links to frequently used sites and self-hosted services (Reading Log, Server Dashboard, Coffee site, etc.)
 
 
 ## How It's Built

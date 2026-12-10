@@ -1,24 +1,18 @@
 ---
 title: "Coffee Site for My Girlfriend's Birthday"
 date: "2026-04-14"
-description: "A small personal project — a coffee ordering siteI built as a birthday gift."
+description: "A small personal project — a coffee ordering site I built as a birthday gift."
 ---
 
-My girlfriend is really into coffee, we used to go out ALL the time for coffee and we both wanted to stop spending sm on it. For her birthday I wanted to come up with a solution for her, where her money concious mind gets to be put to ease and she still gets to have yummy coffee.
+My girlfriend is really into coffee, we used to go out for coffee ALL the time, and we both wanted to stop spending so much on it. For her birthday I wanted to come up with a solution for her, where her money-conscious mind could be at ease and she still gets to have yummy coffee.
 
 ## The Idea
 
-Create a list of recipes that I come up with (or more realistically learn from youtube, instagram, or tiktok) and let her order them like its from a real cafe. Then, when she "orders it" it sends me an email of the drinks she wants.
+Create a list of recipes that I come up with (or more realistically learn from YouTube, Instagram, or TikTok) and let her order them like it's from a real cafe. Then, when she "orders it" it sends me an email of the drinks she wants.
 
-It eventually got expanded on and I added other features like an ingredients list and a cost per drink (how much it was to make each). This way she can see how much she is saving
+It eventually got expanded on and I added other features like an ingredients list and a cost per drink (how much it was to make each). This way she can see how much she is saving.
 
 <!-- SCREENSHOT: coffee site homepage / entry form -->
-
-## How It Works
-
-
-
-<!-- SCREENSHOT: coffee log entry list -->
 
 ## The Email Part
 

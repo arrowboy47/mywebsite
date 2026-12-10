@@ -94,9 +94,10 @@ export default function HomePage({ theme, setTheme }) {
                   me was to make a little website! <br /> <br />
                   I recently graduated from my undergraduate degree in
                   statistics from Cal Poly San Luis Obispo. <br /> <br />
-                  I'm using this time to look for
-                  jobs, explore projects, and learn things that I didn't have
-                  the time to do in school.
+                  These days I'm exploring interesting projects, learning things I
+                  didn't have time for in school, and digging into the areas I'm
+                  excited to work in. If something here sparks an idea, I'm always
+                  up for hearing about it.
                   <br /> <br />
                   I have shared a lot of the things I am working on or just
                   simply want to share that I think are cool and will hopefully
