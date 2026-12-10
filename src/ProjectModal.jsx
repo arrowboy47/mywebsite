@@ -24,6 +24,7 @@ export default function ProjectModal({ project, origin, onClose }) {
   useEffect(() => {
     const el = ref.current;
     if (!el.open) el.showModal();
+    el.focus(); // otherwise the close button starts out with a focus ring
     el.scrollTop = 0;
     document.body.style.overflow = "hidden";
     if (!still()) {
@@ -53,13 +54,14 @@ export default function ProjectModal({ project, origin, onClose }) {
     <dialog
       ref={ref}
       aria-labelledby="project-title"
+      tabIndex={-1}
       onClose={() => !closing.current && onClose()}
       onCancel={(e) => {
         e.preventDefault();
         close();
       }}
       onClick={(e) => e.target === ref.current && close()}
-      className="m-auto w-[min(44rem,92vw)] max-h-[88vh] overflow-y-auto overscroll-contain rounded-3xl border-2 border-latte-mauve dark:border-mocha-mauve bg-latte-base dark:bg-mocha-base p-0 text-latte-text dark:text-mocha-text shadow-2xl backdrop:bg-black/60 backdrop:backdrop-blur-sm"
+      className="no-scrollbar outline-none m-auto w-[min(44rem,92vw)] max-h-[88vh] overflow-y-auto overscroll-contain rounded-3xl border border-latte-surface2 dark:border-mocha-surface2 bg-latte-base dark:bg-mocha-base p-0 text-latte-text dark:text-mocha-text shadow-2xl backdrop:bg-black/60 backdrop:backdrop-blur-sm"
     >
       <div className="space-y-5 p-6 sm:p-8">
         <div className="flex items-start justify-between gap-4">

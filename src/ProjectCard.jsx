@@ -61,11 +61,7 @@ export function TechTags({ tech, onBase = false }) {
 export default function ProjectCard({ project, featured = false, isCurrent = false }) {
   return (
     <article
-      className={`flex flex-col overflow-hidden rounded-2xl border bg-latte-surface0 dark:bg-mocha-surface0 shadow-md transition hover:-translate-y-1 hover:shadow-lg ${
-        featured
-          ? "border-latte-mauve dark:border-mocha-mauve"
-          : "border-latte-surface2 dark:border-mocha-surface2"
-      }`}
+      className={`flex flex-col overflow-hidden rounded-2xl border bg-latte-surface0 dark:bg-mocha-surface0 border-latte-surface2 dark:border-mocha-surface2 shadow-md transition hover:-translate-y-1 hover:shadow-lg`}
     >
       {featured &&
         (project.image ? (
