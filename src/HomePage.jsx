@@ -6,7 +6,6 @@ import { Sun, Moon, Monitor, Menu, X, Linkedin, Github, Mail } from "lucide-reac
 import profilePic from "./assets/Aiden.png";
 
 // for carousel
-import photo1 from "./assets/photos/1.jpg";
 import photo3 from "./assets/photos/3.jpg";
 import photo4 from "./assets/photos/4.jpg";
 import photo5 from "./assets/photos/5.jpg";
@@ -31,7 +30,6 @@ export default function HomePage({ theme, setTheme }) {
   const [menuOpen, setMenuOpen] = useState(false);
 
   const photoReel = [
-    { src: photo1, alt: "Graduation" },
     { src: photo3, alt: "Modded Ipod" },
     { src: photo4, alt: "Mega Garlic" },
     { src: photo5, alt: "My Cat" },
