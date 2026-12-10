@@ -34,6 +34,12 @@ export function ProjectLinks({ project, details = true }) {
           Blog post
         </Link>
       )}
+      {project.live && (
+        <a href={project.live} target="_blank" rel="noopener noreferrer" className={`inline-flex items-center gap-1 ${linkClass}`}>
+          <ExternalLink className="w-4 h-4" />
+          Live site
+        </a>
+      )}
       {project.github && (
         <a href={project.github} target="_blank" rel="noopener noreferrer" className={`inline-flex items-center gap-1 ${linkClass}`}>
           <ExternalLink className="w-4 h-4" />

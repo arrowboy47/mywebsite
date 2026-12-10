@@ -154,12 +154,13 @@ export const projects = [
       why: "I love being out in nature, it's such a great way to reset. Finding where to go meant jumping between the Forest Service, Recreation.gov, ReserveCalifornia and a dozen blogs, so I wanted one place that answers \"where can I camp this weekend?\"",
       how: [
         "It's a Flask app backed by Postgres, pulling from six different sources. You can filter by terrain, elevation, water, toilets, activities, fees, and whether it's open, plus fuzzy search by name.",
-        "Each campsite has a daily weather forecast for your trip dates, nearby hiking trails, and the driving distance from home (or from wherever you are). There's a map, a campsites near you carousel, and optional accounts for saving spots into collections.",
+        "Each campsite has a daily weather forecast for your trip dates, nearby hiking trails, and the driving distance from home (or from wherever you are). There's a map, a campsites near you carousel, and optional accounts for saving spots into collections. It has light and dark themes and works on a phone.",
         "Apache Airflow runs the scrapers on a schedule so the data stays fresh.",
       ],
       next: "I'm working on a smarter search so something like \"somewhere quiet to fish near a lake\" actually works.",
       image: CSpic,
       tech: ["Python", "Flask", "PostgreSQL", "Docker", "Airflow", "Leaflet", "OpenWeather API", "rapidfuzz"],
+      live: "https://campsearch.adduo.fyi",
       github: "https://github.com/arrowboy47/campSearch",
     },
     {
